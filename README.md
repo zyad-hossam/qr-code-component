@@ -2,10 +2,6 @@
 
 My solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H).
 
-## Screenshot
-
-![Screenshot of my QR code component](./screenshot.jpg)
-
 ## Links
 
 - Repository: [GitHub](https://github.com/zyad-hossam/qr-code-component)
